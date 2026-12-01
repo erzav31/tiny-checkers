@@ -1,8 +1,8 @@
 # tiny-checkers
 
-[![License: MIT](https://img.shields.io/github/license/erzav31/tiny-checkers)](https://github.com/erzav31/tiny-checkers/blob/main/LICENSE)
-[![Repo size](https://img.shields.io/github/repo-size/erzav31/tiny-checkers)](https://github.com/erzav31/tiny-checkers)
-[![Last commit](https://img.shields.io/github/last-commit/erzav31/tiny-checkers)](https://github.com/erzav31/tiny-checkers/commits/main)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/erzav31/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/erzav31/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 English draughts (8x8 checkers) engine in 3,980 bytes of Python 3.13
 stdlib-only (`main.py`), built for
